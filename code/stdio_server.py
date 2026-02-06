@@ -1,4 +1,3 @@
-
 import os
 import asyncio
 from mcp.server.fastmcp import FastMCP, Context
@@ -63,6 +62,11 @@ async def list_folders_under_roots(ctx: Context):
     
     return {"roots": roots}
 
-if __name__ == "__main__":
+
+def main():
     print("starting server")
     mcp.run(transport="stdio")
+
+
+if __name__ == "__main__":
+    main()

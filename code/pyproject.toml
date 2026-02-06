@@ -1,5 +1,5 @@
 [project]
-name = "sampling"
+name = "iflow-mcp_thelearningdev-sampling"
 version = "0.1.0"
 description = "Demonstration of sampling with MCP"
 readme = "README.md"
@@ -13,8 +13,8 @@ dependencies = [
     "ruff>=0.13.0",
 ]
 
-[tool.setuptools]
-py-modules = ["client", "server"]
+[project.scripts]
+mcp-server = "stdio_server:main"
 
 [build-system]
 requires = ["setuptools>=61.0"]
